@@ -1,6 +1,5 @@
 
 _**Q: Can I pull data from Google Sheets at runtime?**_ <br>
-<br>
 **A**: No, Unity-Quicksheet is a tool for easy handling of data at edit time. Saying with the technique point of view, all data retrieved from Excel or Google spreadsheet is stored form of an asset file as [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html) derived class object to make it easy for serializing and deserializing.
 
 Unity's [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html) is not a one for persistence data which means there is no way to serialize any **runtime** changed data. Unity-Quicksheet is not invented for that purpose. So if the data you have can be changed at runtime and should be persistence, you should consider other thing such as json which is being for that purpose.
@@ -16,13 +15,11 @@ Google Spreadsheet plugin does not work in the Unity web player’s security san
 <br>
 
 _**Q: Can I get data from Excel file on OSX of Mac machine?**_ <br>
-<br>
 **A**: Yes, it runs on Mac machine without any problems. Keep it mind that save your excel file as '.xls' not as '.xlsx' file on Mac machine otherwise you may get the error, _‘Can’t read content types part!’_
 
 <br>
 
 _**Q: Can I use 'Open Office' instead of Excel?**_  <br>
-<br>
 **A**: Yes, both of them get same result for '.xls' file.
 
 
