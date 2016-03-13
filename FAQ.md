@@ -15,7 +15,7 @@ A: Yes, it runs on Mac machine without any problems. Keep it mind that save your
 
 <br>
 
-_**Q: Can I use _Open Office_ instead of Excel?**_  <br>
+_**Q: Can I use 'Open Office' instead of Excel?**_  <br>
 <br>
 A: Yes, both of them get same result for '.xls' file.
 
