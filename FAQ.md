@@ -9,6 +9,12 @@ On the other hand, there is no reason to get data from Excel at run time on most
 
 <br>
 
+_**Q: Is that support all platforms?**_ <br>
+**A**:Yes, it can run on any platform specified as Unity's build target platform except one restriction, Google spreadsheet on Web Player build target setting. <br>
+Google Spreadsheet plugin does not work in the Unity web player’s security sandbox due to the security restriction on Unity side. So you should change the Platform setting to ‘Stand Alone’ or something else such as _‘iOS’_ or _‘Android’_ platform in the _'Build Setting'_ to make it work.
+
+<br>
+
 _**Q: Can I get data from Excel file on OSX of Mac machine?**_ <br>
 <br>
 **A**: Yes, it runs on Mac machine without any problems. Keep it mind that save your excel file as '.xls' not as '.xlsx' file on Mac machine otherwise you may get the error, _‘Can’t read content types part!’_
