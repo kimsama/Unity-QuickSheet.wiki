@@ -1,7 +1,7 @@
 
 _**Q: Can I pull data from Google Sheets at runtime?**_ <br>
 <br>
-A: No, Unity-Quicksheet is a tool for easy handling of data at edit time. Saying with the technique point of view, all data retrieved from Excel or Google spreadsheet is stored form of an asset file as [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html) derived class object to make it easy to serialize and deserialize.
+A: No, Unity-Quicksheet is a tool for easy handling of data at edit time. Saying with the technique point of view, all data retrieved from Excel or Google spreadsheet is stored form of an asset file as [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html) derived class object to make it easy for serializing and deserializing.
 
 Unity's [ScriptableObject](http://docs.unity3d.com/ScriptReference/ScriptableObject.html) is not a one for persistence data which means there is no way to serialize any **runtime** changed data. Unity-Quicksheet is not invented for that purpose. 
 
