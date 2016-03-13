@@ -9,6 +9,8 @@ On the other hand, there is no reason to get data from Excel at run time on most
 
 <br>
 
-_**Q: Can I run it on OSX of Mac machine?**_ <br>
+_**Q: Can I get data from Excel file on OSX of Mac machine?**_ <br>
 <br>
-A: Yes, it runs on OSX without any problems. 
+A: Yes, it runs on Mac machine without any problems. Keep it mind that save your excel file as '.xls' not as '.xlsx' file on Mac machine otherwise you may get the error, _‘Can’t read content types part !’_
+
+
