@@ -14,6 +14,11 @@ Google Spreadsheet plugin does not work in the Unity web player’s security san
 
 <br>
 
+_**Q: Can I save any changed data from Unity editor back to Excel or Google spreadsheet?**_ <br>
+**A**: No, 
+
+<br>
+
 _**Q: Can I get data from Excel file on OSX of Mac machine?**_ <br>
 **A**: Yes, it runs on Mac machine without any problems. Keep it mind that save your excel file as '.xls' not as '.xlsx' file on Mac machine otherwise you may get the error, _‘Can’t read content types part!’_
 
