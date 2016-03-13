@@ -5,6 +5,8 @@ A: No, Unity-Quicksheet is a tool for easy handling of data at edit time. Saying
 
 On the other hand, there is no reason to get data from Excel at run time. Unity-Quicksheet is not invented for that purpose and 
 
+<br>
+
 _**Q: Can I run it on OSX of Mac machine?**_ <br>
 <br>
 A: Yes, it runs on OSX without any problems. 
