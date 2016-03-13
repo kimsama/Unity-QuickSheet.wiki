@@ -13,4 +13,9 @@ _**Q: Can I get data from Excel file on OSX of Mac machine?**_ <br>
 <br>
 A: Yes, it runs on Mac machine without any problems. Keep it mind that save your excel file as '.xls' not as '.xlsx' file on Mac machine otherwise you may get the error, _‘Can’t read content types part !’_
 
+<br>
+
+_**Q: Can I use _Open Office_ instead of Excel?**_ <br>
+A: Yes, both of them get same result for '.xls' file.
+
 
