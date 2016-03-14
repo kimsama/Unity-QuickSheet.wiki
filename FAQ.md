@@ -15,7 +15,7 @@ Google Spreadsheet plugin does not work in the Unity web player’s security san
 <br>
 
 _**Q: Can I save any changed data from Unity editor back to Excel or Google spreadsheet?**_ <br>
-**A**: No, you can. Keep changes on Excel or Google drive and make one way for the data flow is more error proof. 
+**A**: No, you can. Keep changes on Excel or Google drive and make one way for the data flow is better for error proof. 
 
 <br>
 
